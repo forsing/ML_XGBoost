@@ -95,9 +95,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_2990.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4736_k99_loto_plus_1746.csv"),
+    Path("/data/loto7_4736_k99.csv"),
+    Path("/data/loto7_4736_k99_loto_2990.csv"),
+    Path("/data/loto7_4736_k99_loto_plus_1746.csv"),
 )
 
 
@@ -3600,17 +3600,17 @@ Exact Forward-Backward | Dynamic Programming MAP
 loto7_4736_k99.csv
 VALIDACIJA | NLL 16.54886990
 TEST       | NLL 16.54874353
-NEXT       | 02 09 10 13 15 16 19
+NEXT       | 02 x 10 y 15 z 19
 
 loto7_4736_k99_loto_2990.csv
 VALIDACIJA | NLL 16.54915805
 TEST       | NLL 16.54928842
-NEXT       | 04 06 15 23 26 33 39
+NEXT       | 04 x 15 y 26 z 39
 
 loto7_4736_k99_loto_plus_1746.csv
 VALIDACIJA | NLL 16.54769302
 TEST       | NLL 16.55123971
-NEXT       | 04 13 17 18 19 26 39
+NEXT       | 04 x 17 y 19 z 39
 
 ==================================================================
 """
